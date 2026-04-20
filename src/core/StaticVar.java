@@ -85,7 +85,6 @@ public class StaticVar {
         sv.getAddress();
         sv2.getAddress();
         sv3.getAddress();
-
         // Calling static method using class name
         StaticVar.getCity();
         StaticVar.getCity();
